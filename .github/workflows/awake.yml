@@ -1,0 +1,23 @@
+# 每天打一次招呼，免費的存檔服務才不會因為一個星期沒人用就睡著。
+# 只用公開的網址和公開的鑰匙；不會開帳號，也不會改任何人的存檔。
+name: awake
+on:
+  schedule:
+    - cron: '23 20 * * *'
+  workflow_dispatch:
+permissions: {}
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: hello
+        run: |
+          for i in 1 2 3; do
+            r=$(curl -sS -m 40 -X POST "https://riejdutplcnzbyivregn.supabase.co/functions/v1/account?forceFunctionRegion=ap-northeast-1" \
+              -H "apikey: sb_publishable_r_coV8ParSM0gWC4WpAczA_Djn-Ovag" -H "Content-Type: application/json" -d '{"do":"hello"}') || r=''
+            echo "answer: $r"
+            case "$r" in *'"e":"bad"'*) exit 0;; esac
+            sleep 20
+          done
+          exit 1

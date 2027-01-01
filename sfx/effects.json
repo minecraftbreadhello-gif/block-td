@@ -1,0 +1,368 @@
+{
+"back": {
+"n": 2,
+"gain": 0.2,
+"max": 1
+},
+"big_bite": {
+"n": 2,
+"gain": 0.8,
+"max": 2
+},
+"big_bow": {
+"n": 2,
+"gain": 0.8,
+"max": 2
+},
+"big_clock": {
+"n": 2,
+"gain": 0.8,
+"max": 2
+},
+"big_drumL": {
+"n": 2,
+"gain": 0.8,
+"max": 2
+},
+"big_fire": {
+"n": 2,
+"gain": 0.8,
+"max": 2
+},
+"big_ice": {
+"n": 2,
+"gain": 0.8,
+"max": 2
+},
+"big_king": {
+"n": 2,
+"gain": 0.8,
+"max": 2
+},
+"big_laser": {
+"n": 2,
+"gain": 0.8,
+"max": 2
+},
+"big_mine": {
+"n": 2,
+"gain": 0.8,
+"max": 2
+},
+"big_poison": {
+"n": 2,
+"gain": 0.8,
+"max": 2
+},
+"big_quake": {
+"n": 2,
+"gain": 0.8,
+"max": 2
+},
+"big_snipe": {
+"n": 2,
+"gain": 0.8,
+"max": 2
+},
+"big_spit": {
+"n": 2,
+"gain": 0.8,
+"max": 2
+},
+"big_wind": {
+"n": 2,
+"gain": 0.8,
+"max": 2
+},
+"big_zap": {
+"n": 2,
+"gain": 0.8,
+"max": 2
+},
+"boom": {
+"n": 4,
+"gain": 0.6,
+"max": 3
+},
+"boss_down": {
+"n": 1,
+"gain": 0.8,
+"max": 1,
+"fix": 1
+},
+"boss_in": {
+"n": 1,
+"gain": 0.7,
+"max": 1,
+"fix": 1
+},
+"build": {
+"n": 4,
+"gain": 0.4,
+"max": 1
+},
+"buy": {
+"n": 4,
+"gain": 0.3,
+"max": 1
+},
+"castle_hit": {
+"n": 4,
+"gain": 0.6,
+"max": 2
+},
+"castle_low": {
+"n": 1,
+"gain": 0.5,
+"max": 1
+},
+"combo": {
+"n": 10,
+"gain": 0.34,
+"max": 3,
+"fix": 1
+},
+"crit": {
+"n": 4,
+"gain": 0.3,
+"max": 2
+},
+"dry": {
+"n": 1,
+"gain": 0.25,
+"max": 1
+},
+"emerald": {
+"n": 4,
+"gain": 0.26,
+"max": 3
+},
+"equip": {
+"n": 3,
+"gain": 0.34,
+"max": 1
+},
+"giant_lava": {
+"n": 2,
+"gain": 0.8,
+"max": 1,
+"fix": 1
+},
+"giant_steel": {
+"n": 2,
+"gain": 0.8,
+"max": 1,
+"fix": 1
+},
+"giant_storm": {
+"n": 2,
+"gain": 0.8,
+"max": 1,
+"fix": 1
+},
+"headshot": {
+"n": 4,
+"gain": 0.42,
+"max": 2
+},
+"heart": {
+"n": 1,
+"gain": 0.4,
+"max": 1
+},
+"hit": {
+"n": 4,
+"gain": 0.2,
+"max": 4
+},
+"hurt": {
+"n": 3,
+"gain": 0.55,
+"max": 2
+},
+"kill": {
+"n": 5,
+"gain": 0.4,
+"max": 4
+},
+"level": {
+"n": 1,
+"gain": 0.5,
+"max": 1,
+"fix": 1
+},
+"lose": {
+"n": 1,
+"gain": 0.6,
+"max": 1,
+"fix": 1
+},
+"merge": {
+"n": 3,
+"gain": 0.6,
+"max": 1,
+"fix": 1
+},
+"merge_fail": {
+"n": 1,
+"gain": 0.5,
+"max": 1
+},
+"multi": {
+"n": 4,
+"gain": 0.5,
+"max": 1,
+"fix": 1
+},
+"open": {
+"n": 2,
+"gain": 0.22,
+"max": 1
+},
+"own_bite": {
+"n": 4,
+"gain": 0.62,
+"max": 5
+},
+"own_bow": {
+"n": 4,
+"gain": 0.62,
+"max": 5
+},
+"own_clock": {
+"n": 4,
+"gain": 0.62,
+"max": 5
+},
+"own_drumL": {
+"n": 4,
+"gain": 0.62,
+"max": 5
+},
+"own_fire": {
+"n": 4,
+"gain": 0.62,
+"max": 5
+},
+"own_ice": {
+"n": 4,
+"gain": 0.62,
+"max": 5
+},
+"own_king": {
+"n": 4,
+"gain": 0.62,
+"max": 5
+},
+"own_laser": {
+"n": 4,
+"gain": 0.62,
+"max": 5
+},
+"own_mine": {
+"n": 4,
+"gain": 0.62,
+"max": 5
+},
+"own_poison": {
+"n": 4,
+"gain": 0.62,
+"max": 5
+},
+"own_quake": {
+"n": 4,
+"gain": 0.62,
+"max": 5
+},
+"own_snipe": {
+"n": 4,
+"gain": 0.62,
+"max": 5
+},
+"own_spit": {
+"n": 4,
+"gain": 0.62,
+"max": 5
+},
+"own_wind": {
+"n": 4,
+"gain": 0.62,
+"max": 5
+},
+"own_zap": {
+"n": 4,
+"gain": 0.62,
+"max": 5
+},
+"press": {
+"n": 4,
+"gain": 0.22,
+"max": 2
+},
+"ready": {
+"n": 1,
+"gain": 0.22,
+"max": 1,
+"fix": 1
+},
+"reload": {
+"n": 3,
+"gain": 0.35,
+"max": 1
+},
+"sell": {
+"n": 2,
+"gain": 0.3,
+"max": 1
+},
+"shield": {
+"n": 3,
+"gain": 0.45,
+"max": 2
+},
+"stomp": {
+"n": 4,
+"gain": 0.5,
+"max": 3
+},
+"swap": {
+"n": 3,
+"gain": 0.26,
+"max": 1
+},
+"title": {
+"n": 2,
+"gain": 0.7,
+"max": 1,
+"fix": 1
+},
+"upgrade": {
+"n": 3,
+"gain": 0.4,
+"max": 1,
+"fix": 1
+},
+"wake": {
+"n": 4,
+"gain": 0.2,
+"max": 2,
+"fix": 1
+},
+"wave": {
+"n": 1,
+"gain": 0.5,
+"max": 1,
+"fix": 1
+},
+"win": {
+"n": 1,
+"gain": 0.7,
+"max": 1,
+"fix": 1
+},
+"zoom": {
+"n": 2,
+"gain": 0.18,
+"max": 1
+}
+}
